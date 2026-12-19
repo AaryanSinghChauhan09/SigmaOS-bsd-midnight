@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-midnight-maintenance
-description: Maintain SigmaOS-bsd-midnight (system): SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management
+description: "Maintain SigmaOS-bsd-midnight (system): SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management"
 ---
 
 # SigmaOS-bsd-midnight Maintenance & Parity Skill
