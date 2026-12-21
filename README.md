@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-userland`
+
+Identical 128-line Supervisor scaffold consolidated into SigmaOS-userland (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
