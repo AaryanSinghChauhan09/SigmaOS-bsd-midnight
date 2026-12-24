@@ -1,6 +1,6 @@
 # SigmaOS-bsd-midnight
 
-- **Description:** SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management
+- **Description:** BSD Midnight - Desktop-oriented BSD with dark theme management
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** inline/unit tests detected

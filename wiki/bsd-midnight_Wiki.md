@@ -1,6 +1,6 @@
 # SigmaOS-bsd-midnight Component Wiki
 
-SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management
+BSD Midnight - Desktop-oriented BSD with dark theme management
 
 ## Component contract
 

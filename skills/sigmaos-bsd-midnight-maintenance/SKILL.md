@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bsd-midnight` code, tests, manifests,
 |-------|-------|
 | **Name** | `SigmaOS-bsd-midnight` |
 | **Kebab** | `bsd-midnight` |
-| **Description** | SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management |
+| **Description** | BSD Midnight - Desktop-oriented BSD with dark theme management |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

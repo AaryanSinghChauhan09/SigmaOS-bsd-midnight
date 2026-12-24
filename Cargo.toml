@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-midnight"
-description = "SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management"
+description = "BSD Midnight - Desktop-oriented BSD with dark theme management"
 
 [lib]
 name = "sigmaos_bsd_midnight"

@@ -1,10 +1,10 @@
 # SigmaOS-bsd-midnight
 
-SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management
+BSD Midnight - Desktop-oriented BSD with dark theme management
 
 ## Overview
 
-`SigmaOS-bsd-midnight` — SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management. It follows the fleet-wide
+`SigmaOS-bsd-midnight` — BSD Midnight - Desktop-oriented BSD with dark theme management. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

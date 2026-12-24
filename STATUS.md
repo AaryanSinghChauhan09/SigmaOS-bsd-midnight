@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management
+- **Description:** BSD Midnight - Desktop-oriented BSD with dark theme management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bsd-midnight` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
